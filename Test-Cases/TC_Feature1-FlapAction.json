@@ -1,0 +1,83 @@
+[
+  {
+    "TC_ID": "FB_FEAT01_TC01",
+    "Type": "Functional",
+    "Description": "Verify that the bird flaps upward when SPACE key is pressed during active gameplay",
+    "Preconditions": "Game is installed and running; player is on the main gameplay screen; game is in running state (not paused or game-over).",
+    "Steps": "1. Start a new game.\n2. Wait until the bird begins to fall due to gravity.\n3. Press the SPACE key once.",
+    "Expected_Result": "The bird immediately gains upward velocity and moves upward in response to the SPACE key press.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC02",
+    "Type": "Functional",
+    "Description": "Verify that the bird flaps upward when the screen is tapped on a touch-enabled device",
+    "Preconditions": "Game is running on a touch-enabled device; game is in active gameplay state.",
+    "Steps": "1. Start a new game.\n2. Wait until the bird begins to fall.\n3. Tap once on the gameplay area of the screen.",
+    "Expected_Result": "The bird gains upward velocity and moves upward immediately after the tap.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC03",
+    "Type": "Functional",
+    "Description": "Verify that multiple quick SPACE key presses result in multiple flaps",
+    "Preconditions": "Game is in active gameplay state.",
+    "Steps": "1. Start a new game.\n2. Allow the bird to stabilize in mid-air.\n3. Quickly press the SPACE key three times in succession.",
+    "Expected_Result": "The bird performs three distinct flaps, with visible upward movement corresponding to each key press.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC04",
+    "Type": "Functional",
+    "Description": "Verify that holding down SPACE does not cause continuous unintended flapping if only single-tap behavior is intended",
+    "Preconditions": "Game design specifies that flapping is triggered per discrete input, not by holding the key.",
+    "Steps": "1. Start a new game.\n2. Press and hold the SPACE key for 2–3 seconds.",
+    "Expected_Result": "The bird performs at most one flap at the moment the key is first pressed and does not continuously flap while the key is held.",
+    "Priority": "Medium"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC05",
+    "Type": "Negative",
+    "Description": "Verify that pressing SPACE on the start screen (before the game begins) only starts the game and does not cause an extra unintended flap",
+    "Preconditions": "Game is on the start screen, not yet in active gameplay.",
+    "Steps": "1. Open the game and remain on the start screen.\n2. Press SPACE to start the game.\n3. Observe the bird's initial movement.",
+    "Expected_Result": "The game transitions into active gameplay with the bird in its normal starting position/behavior. No extra unintended upward jump beyond the designed start behavior should occur.",
+    "Priority": "Medium"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC06",
+    "Type": "Negative",
+    "Description": "Verify that pressing SPACE or tapping the screen has no effect after game over",
+    "Preconditions": "Game is in game-over state.",
+    "Steps": "1. Start a new game.\n2. Intentionally collide with an obstacle or the ground to trigger game-over.\n3. Press SPACE multiple times and tap the screen several times.",
+    "Expected_Result": "The bird does not flap or move upward; the game remains in the game-over state until the proper restart action is performed.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC07",
+    "Type": "Negative",
+    "Description": "Verify that tapping outside the gameplay window (e.g., on a UI overlay or notification) does not trigger a flap",
+    "Preconditions": "Game is running in windowed mode or with overlay UI elements available.",
+    "Steps": "1. Start a new game.\n2. Move the pointer outside the main gameplay area (if applicable) or trigger an overlay (e.g., pause menu or notification).\n3. Tap or click on the non-gameplay area.",
+    "Expected_Result": "The bird does not flap and its movement is unaffected by taps/clicks outside the gameplay area.",
+    "Priority": "Low"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC08",
+    "Type": "Edge",
+    "Description": "Verify flap behavior when input is given very close to the ground",
+    "Preconditions": "Game is in active gameplay; bird is falling toward the ground.",
+    "Steps": "1. Start a new game.\n2. Allow the bird to fall until it is very close to the ground.\n3. Press SPACE or tap the screen once just before it touches the ground.",
+    "Expected_Result": "Depending on game design, either the bird successfully flaps upward before hitting the ground, or if the timing is too late, a game-over occurs. The behavior must be consistent with design specifications.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT01_TC09",
+    "Type": "Edge",
+    "Description": "Verify flap behavior when input is given very close to an incoming pipe",
+    "Preconditions": "Game is in active gameplay; bird is approaching a gap between pipes.",
+    "Steps": "1. Start a new game.\n2. Navigate toward a pipe gap.\n3. When the bird is very close to the lower edge of the upper pipe or upper edge of the lower pipe, press SPACE or tap once.",
+    "Expected_Result": "The bird's flap is applied correctly and collision detection still works as intended, either allowing the bird to pass cleanly through the gap or triggering a game-over if the flap is mistimed.",
+    "Priority": "High"
+  }
+]

@@ -1,0 +1,38 @@
+FEATURE LIST OF OUR TEST FLAPPY BIRD GAME
+1. Player Flap Action
+
+Player gains upward velocity when the screen is tapped or SPACE is pressed.
+
+2. Gravity System
+
+Bird falls automatically when no input is given.
+
+3. Collision with Pipes
+
+Game over when bird collides with top/bottom pipe.
+
+4. Collision with Ground
+
+Game over when bird hits the ground.
+
+5. Scoring System
+
+Score increases when bird successfully passes between pipes.
+
+6.Background movement
+
+Background and the floor entirely move to simulate forward movement of the bird
+
+7.Game start trigger
+
+Game begins when the user taps the screen or presses space
+
+8. Game reset
+
+Game resets when player taps screen after game over
+
+9.Obstacle Generator
+
+Pipes appear at random vertical offsets at regular intervals.
+
+

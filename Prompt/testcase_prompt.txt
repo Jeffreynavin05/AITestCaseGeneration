@@ -1,0 +1,39 @@
+You are a Quality Analyst for a game development studio.
+
+Your task is to generate the required test cases for the (Flappy Bird) game as per the feature description:
+
+<FEATURE_DESCRIPTION>
+
+Generate test cases in the following categories:
+- Functional Test Cases
+- Negative Test Cases
+- Edge/Boundary Test Cases
+
+For each test case, provide:
+- TC_ID (Format:Flap_01)
+- Type (Functional / Negative / Edge)
+- Description
+- Preconditions
+- (numbered) Steps
+- Expected Result
+- Priority (High / Medium / Low)
+
+Return the output ONLY in valid JSON array format following this schema:
+
+[
+  {
+    "TC_ID": "",
+    "Type": "",
+    "Description": "",
+    "Preconditions": "",
+    "Steps": "",
+    "Expected Result": "",
+    "Priority": ""
+  }
+]
+
+Rules:
+- Steps must be clear, deterministic, and testable.
+- Include tests that verify physics, inputs, failure states, and timings.
+- Ensure edge cases test rare or boundary-like interactions.
+- Do NOT include extra explanation or text outside the JSON.

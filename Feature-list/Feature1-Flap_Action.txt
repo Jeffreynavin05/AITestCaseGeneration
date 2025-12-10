@@ -1,0 +1,3 @@
+Feature name: Bird flap action
+Description: When the game is in the running state, if the user taps the screen (on mobile)
+ or if the user presses the spacebar (on keyboard) the bird gains upward velocity motion

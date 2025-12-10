@@ -1,0 +1,100 @@
+Flappy Bird – Test Plan
+1. Objective
+Our objective in this test plan is to validate the core mechanics and features of Flappy bird game and to ensure
+that the game Runs smmothly,Is stable and ensuring a reliable and consistent user experience across different gameplay scenarios.
+
+2. Scope
+
+In Scope:
+
+Player flap mechanics
+
+Gravity behavior
+
+Collision with pipes
+
+Collision with ground
+
+Scoring system
+
+Pipe generation
+
+Game start and restart flow
+
+Out of Scope:
+
+Audio quality testing
+
+Monetization or ads (if any)
+
+Multiplayer or online features
+
+3. Test Approach
+
+Manual test case generation supported by AI-assisted automation
+
+Functional testing for core gameplay mechanics
+
+Negative testing for invalid states and inputs
+
+Edge and boundary testing for timing- and physics-sensitive scenarios
+
+AI-driven test coverage analysis to identify gaps and risk areas
+
+4. Test Environment
+
+Platform: Browser / Desktop (Keyboard Input)
+
+OS: Windows / macOS 
+
+Input Devices: Keyboard, Touch (if applicable)
+
+Tools: AI-assisted test generation, Excel for documentation
+
+5. Test Deliverables
+
+Feature-wise test cases (JSON format)
+
+Consolidated test suite (Excel)
+
+Test coverage analysis report
+
+Test summary report
+
+6. Entry and Exit Criteria
+
+Entry Criteria:
+
+Game build is stable and playable
+
+Core mechanics implemented
+
+Exit Criteria:
+
+All planned test cases reviewed
+
+Major functional risks identified
+
+Test coverage analysis completed
+
+7. Risks and Assumptions
+
+Risks:
+
+Physics-based timing issues may cause inconsistent behavior
+
+Collision hitboxes may lead to false positives or negatives
+
+Assumptions:
+
+Game follows standard Flappy Bird mechanics
+
+Game design remains consistent during testing
+
+8. Roles and Responsibilities
+
+Test Planning & Execution: QA Intern
+
+Test Documentation & Reporting: QA Intern
+
+Coverage Analysis: AI-assisted QA workflow

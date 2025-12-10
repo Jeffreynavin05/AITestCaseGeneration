@@ -1,0 +1,47 @@
+[
+  {
+    "TC_ID": "FB_FEAT02_TC01",
+    "Type": "Functional",
+    "Description": "Verify that the bird continuously falls downward when no input is provided",
+    "Preconditions": "Game is in active gameplay state.",
+    "Steps": "1. Start a new game.\n2. Do not provide any input.\n3. Observe the bird’s movement.",
+    "Expected_Result": "The bird continuously moves downward due to gravity.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT02_TC02",
+    "Type": "Functional",
+    "Description": "Verify gravity resumes immediately after a flap",
+    "Preconditions": "Game is running.",
+    "Steps": "1. Start a new game.\n2. Press SPACE once.\n3. Observe bird movement after upward motion ends.",
+    "Expected_Result": "After upward movement from flap, gravity pulls the bird downward smoothly.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT02_TC03",
+    "Type": "Negative",
+    "Description": "Verify gravity is not affected by rapid or repeated flaps",
+    "Preconditions": "Game is running.",
+    "Steps": "1. Start the game.\n2. Press SPACE rapidly multiple times.\n3. Stop providing input.",
+    "Expected_Result": "Regardless of flap frequency, gravity consistently pulls the bird downward when no input is given.",
+    "Priority": "Medium"
+  },
+  {
+    "TC_ID": "FB_FEAT02_TC04",
+    "Type": "Negative",
+    "Description": "Verify gravity does not apply when game is over",
+    "Preconditions": "Game is in game-over state.",
+    "Steps": "1. Trigger game over.\n2. Observe bird movement.",
+    "Expected_Result": "Bird stops moving and gravity no longer applies after game over.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT02_TC05",
+    "Type": "Edge",
+    "Description": "Verify gravity behavior when bird is near the top boundary of the screen",
+    "Preconditions": "Game is running.",
+    "Steps": "1. Continuously flap to move bird near top of screen.\n2. Stop input.",
+    "Expected_Result": "Bird begins to fall immediately due to gravity without clipping or freezing at the boundary.",
+    "Priority": "Medium"
+  }
+]

@@ -1,0 +1,15 @@
+You are a Game Quality Analyst and have been tasked to review all the existing test suites.
+
+Given the following test cases for a Flappy Bird game feature, analyze the coverage and answer the following:
+1. Are there any missing functional scenarios?
+2. Are there important negative test cases not covered?
+3. Are there additional edge or boundary cases that should be tested?
+4. Identify any potential high risk areas in gameplay behavior.
+5. Suggest improvements to increase overall test coverage.
+
+Provide the output in a structured and clear format with headings.
+Do NOT change or rewrite any existing test cases.
+The main focus should be on Analysis and Recommendation
+
+Test Cases:
+(Paste all the test cases here)

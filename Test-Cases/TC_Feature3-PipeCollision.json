@@ -1,0 +1,47 @@
+[
+  {
+    "TC_ID": "FB_FEAT03_TC01",
+    "Type": "Functional",
+    "Description": "Verify game over occurs when bird collides with a pipe",
+    "Preconditions": "Game is running; pipes are generated.",
+    "Steps": "1. Start a new game.\n2. Fly the bird into a pipe intentionally.",
+    "Expected_Result": "Game immediately transitions to game-over state.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT03_TC02",
+    "Type": "Functional",
+    "Description": "Verify bird does not pass through pipes without collision",
+    "Preconditions": "Game is running.",
+    "Steps": "1. Start the game.\n2. Attempt to fly directly into a pipe.",
+    "Expected_Result": "Collision is detected and game over occurs; bird does not pass through pipes.",
+    "Priority": "High"
+  },
+  {
+    "TC_ID": "FB_FEAT03_TC03",
+    "Type": "Negative",
+    "Description": "Verify collision detection is inactive before the game starts",
+    "Preconditions": "Game is on start screen.",
+    "Steps": "1. Do not start the game.\n2. Observe pipe interactions (if any visible).",
+    "Expected_Result": "No collision is detected before gameplay begins.",
+    "Priority": "Low"
+  },
+  {
+    "TC_ID": "FB_FEAT03_TC04",
+    "Type": "Negative",
+    "Description": "Verify collision detection does not trigger multiple game-over events",
+    "Preconditions": "Game is running.",
+    "Steps": "1. Fly into a pipe to trigger collision.\n2. Observe game state after impact.",
+    "Expected_Result": "Game-over is triggered only once without repeated events or crashes.",
+    "Priority": "Medium"
+  },
+  {
+    "TC_ID": "FB_FEAT03_TC05",
+    "Type": "Edge",
+    "Description": "Verify collision detection when bird barely touches pipe edge",
+    "Preconditions": "Game is running.",
+    "Steps": "1. Navigate bird very close to the pipe edge.\n2. Slightly clip the pipe.",
+    "Expected_Result": "Collision is detected according to defined hitbox boundaries consistently.",
+    "Priority": "High"
+  }
+]
